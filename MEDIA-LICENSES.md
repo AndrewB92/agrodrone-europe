@@ -21,6 +21,6 @@ Do not present stock footage as proof of actual company operations. The montage 
 
 ## Published files
 
-- `assets/hero-de-20261208.mp4` — German hero video.
-- `assets/hero-pl-20261208.mp4` — Polish hero video; byte-identical to the German video as supplied.
-- `assets/hero-drone-poster-20261208.webp` — shared hero video poster.
+- `assets/hero/agricultural-drone-video-de.mp4` — German hero video.
+- `assets/hero/agricultural-drone-video-pl.mp4` — Polish hero video; byte-identical to the German video as supplied.
+- `assets/hero/agricultural-drone-video-poster.webp` — shared hero video poster.

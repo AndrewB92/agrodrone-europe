@@ -17,6 +17,10 @@ A lightweight static website built with HTML, CSS and vanilla JavaScript.
 ├── style.css
 ├── script.js
 ├── assets/
+│   ├── hero/
+│   ├── industries/
+│   ├── marketing/
+│   └── services/
 ├── pl/
 │   └── index.html
 ├── robots.txt
