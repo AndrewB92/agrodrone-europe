@@ -53,6 +53,10 @@ Both language versions use Web3Forms.
 * German homepage (`/`)
 * Polish homepage (`/pl`)
 
+## Media
+
+See [MEDIA-LICENSES.md](./MEDIA-LICENSES.md) for source provenance, licensing notes, and the published video and poster files.
+
 ## Browser Support
 
 Works in all modern browsers.
